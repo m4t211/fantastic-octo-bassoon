@@ -1,0 +1,18 @@
+[package]
+name = "sello"
+version = "0.1.0"
+edition = "2021"
+description = "Control de versiones minimalista para archivos normales"
+license = "MIT"
+
+[[bin]]
+name = "sello"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+
+[dependencies]
+crossterm = "0.29.0"
+ratatui = "0.30.2"
